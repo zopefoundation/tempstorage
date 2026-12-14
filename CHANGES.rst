@@ -6,13 +6,9 @@ Changelog
 
 - Move package metadata from setup.py to pyproject.toml.
 
-- Add support for Python 3.14, 3.15.
+- Add support for Python 3.12, 3.13, 3.14, 3.15.
 
-- Drop support for Python 3.10, 3.9.
-
-- Add support for Python 3.12, 3.13.
-
-- Drop support for Python 3.7, 3.8.
+- Drop support for Python 3.7, 3.8, 3.10, 3.9.
 
 
 6.0 (2023-03-24)
