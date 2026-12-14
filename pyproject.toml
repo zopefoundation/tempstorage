@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tempstorage"
-version = "6.1.dev0"
+version = "6.1"
 description = "A RAM-based storage for ZODB"
 license = "ZPL-2.1"
 classifiers = [
