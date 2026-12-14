@@ -7,6 +7,58 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+
+[project]
+name = "tempstorage"
+version = "6.1.dev0"
+description = "A RAM-based storage for ZODB"
+license = "ZPL-2.1"
+classifiers = [
+    "Development Status :: 6 - Mature",
+    "Environment :: Web Environment",
+    "Framework :: ZODB",
+    "Framework :: Zope",
+    "Framework :: Zope :: 4",
+    "Framework :: Zope :: 5",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Topic :: Internet",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Internet :: WWW/HTTP :: Session",
+]
+dynamic = ["readme"]
+requires-python = ">=3.11"
+authors = [
+    {name = "Zope Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+maintainers = [
+    {name = "Plone Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+dependencies = [
+    "ZODB >= 5.6",
+    "zope.testing",
+]
+keywords = ["zope", "plone", "zodb"]
+
+[project.optional-dependencies]
+test = [
+    "zope.testrunner",
+]
+
+[project.urls]
+Source = "https://github.com/zopefoundation/tempstorage"
+Issues = "https://github.com/zopefoundation/tempstorage/issues"
+Changelog = "https://raw.githubusercontent.com/zopefoundation/tempstorage/master/CHANGES.rst"
+
 [tool.coverage.run]
 branch = true
 source = ["tempstorage"]
@@ -29,3 +81,6 @@ exclude_lines = [
 
 [tool.coverage.html]
 directory = "parts/htmlcov"
+
+[tool.setuptools.dynamic]
+readme = {file = ["README.rst", "CHANGES.rst"]}
